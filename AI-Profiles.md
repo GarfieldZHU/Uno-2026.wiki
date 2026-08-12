@@ -4,4 +4,4 @@
 weights action pressure and color choice. `uno-2026-ai-easy` keeps readable simple
 pacing. `uno-2026-ai-strategist` adds low-hand opponent pressure and two-player
 reverse value. The historical names are a bridge, not a claim of recovered private
-heuristics. See [`docs/AI_PROFILES.md`](https://github.com/GarfieldZHU/Uno-2026/blob/main/docs/AI_PROFILES.md).
+heuristics. See [`docs/AI_PROFILES.md`](../docs/AI_PROFILES.md).
