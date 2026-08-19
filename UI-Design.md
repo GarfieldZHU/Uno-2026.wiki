@@ -27,4 +27,9 @@ the resolved face, and the inserted card glows for two seconds. Other clients
 only receive the public count update. Finished tables reveal play-again/exit
 actions after five seconds and keep a compact exit control in the top-right corner.
 
+The opening deal uses rendered geometry instead of fixed viewport offsets. It
+measures the draw pile and every seat/hand destination, sends card backs to
+those anchors, shows the human hand as `0/N`, and reveals the human SVG faces
+only after the final card lands.
+
 Implementation reference: [`docs/TABLE_UI_REFERENCE.md`](../docs/TABLE_UI_REFERENCE.md).

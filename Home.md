@@ -14,8 +14,10 @@ room service is in-memory.
 The main menu keeps only Start game, Settings, and About. Settings supports 3–10
 offline seats (four by default), one human plus AI seats, and an independent
 1–30 second pause for every AI seat (three by default). The felt table uses SVG
-card art, a 3.8-second initial deal with a starting-player callout, connected
-translucent direction arrows that brighten on hover, short draw/play/shuffle
+card art and a measured 3.8-second initial deal: the source is the rendered draw
+pile, each destination is the rendered seat fan or human hand slot, and the
+human count advances from `0/N` while backs arrive before the final face reveal.
+It then shows a starting-player callout, connected translucent direction arrows that brighten on hover, short draw/play/shuffle
 motion, a winner/loser settlement layer, and an on-demand chronological discard
 history. A quiet match-record control captures public snapshot events for local
 replay and JSON export. Online rooms can mix multiple humans with AI seats and expose a
